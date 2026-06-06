@@ -1,0 +1,8 @@
+[
+  "tests/test_algorithms.py::test_a_star_grid",
+  "tests/test_algorithms.py::test_bfs_dfs",
+  "tests/test_algorithms.py::test_data_structures",
+  "tests/test_algorithms.py::test_dijkstra",
+  "tests/test_algorithms.py::test_dp",
+  "tests/test_algorithms.py::test_sorts_match_builtin"
+]
